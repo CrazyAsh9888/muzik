@@ -1,0 +1,24 @@
+{
+  "name": "muzik",
+  "version": "1.0.0",
+  "description": "Premium Audio Devices Showcase Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "audio",
+    "devices",
+    "music",
+    "headphones",
+    "speakers",
+    "earbuds"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/Muzik.git"
+  }
+}
